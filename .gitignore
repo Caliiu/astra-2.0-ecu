@@ -1,0 +1,22 @@
+# xtool é um repositório próprio (ferramenta de build do iOS)
+xtool/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python (testes virtuais)
+__pycache__/
+*.pyc
+.venv/
+
+# PlatformIO / Arduino
+.pio/
+.vscode/
+*.log
+
+# macOS / iOS build
+DerivedData/
+*.xcodeproj/

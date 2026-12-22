@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Nome exibido no iPhone -->
+    <key>CFBundleDisplayName</key>
+    <string>Astra ECU</string>
+
+    <!-- BLE: necessário para o iOS liberar o acesso ao Bluetooth -->
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Astra ECU usa Bluetooth para se conectar ao módulo ESP32 do carro.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>Astra ECU usa Bluetooth para se conectar ao módulo ESP32 do carro.</string>
+
+    <!-- Background: manter a conexão BLE com a ECU ligada -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>bluetooth-central</string>
+    </array>
+
+    <!-- Orientação: retrato (dashboard) -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>
